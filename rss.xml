@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sourav</title>
+    <link>https://sourav-devv.github.io</link>
+    <description>Software engineer making AI systems measurable and reliable: LLM and agent evaluation, golden datasets, LLM-as-a-judge and automated regression checks.</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://sourav-devv.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>From a Full House to an Empty Room</title>
+      <link>https://sourav-devv.github.io/blog/from_a_full_house_to_an_empty_room</link>
+      <guid isPermaLink="true">https://sourav-devv.github.io/blog/from_a_full_house_to_an_empty_room</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Growing up in a joint family, then learning to live alone, and what that journey taught me.</description>
+      <category>Life</category>
+      <category>JointFamily</category>
+      <category>LivingAlone</category>
+    </item>
+    <item>
+      <title>Anatomy of an AI Agent: How LLM, RAG, Memory, and MCP Work Together</title>
+      <link>https://sourav-devv.github.io/blog/rag_memory_mcp_anatomy_of_a_real_ai_agentic_system</link>
+      <guid isPermaLink="true">https://sourav-devv.github.io/blog/rag_memory_mcp_anatomy_of_a_real_ai_agentic_system</guid>
+      <pubDate>Sun, 22 Feb 2026 00:00:00 GMT</pubDate>
+      <description>Deep dive into the architecture of a real-world AI agentic system that uses LLM, RAG, Memory, and MCP to build a context-aware AI agent.</description>
+      <category>AgenticAI</category>
+      <category>LLMs</category>
+      <category>RAG</category>
+      <category>MCP</category>
+      <category>Memory</category>
+    </item>
+    <item>
+      <title>Building a Distributed Image Data Pipeline: From Raw GCS Bytes to Versioned ML-Ready Tensors</title>
+      <link>https://sourav-devv.github.io/blog/gcp_image_pipeline_dataproc_airflow_gcs</link>
+      <guid isPermaLink="true">https://sourav-devv.github.io/blog/gcp_image_pipeline_dataproc_airflow_gcs</guid>
+      <pubDate>Thu, 25 Dec 2025 00:00:00 GMT</pubDate>
+      <description>Build a production-grade image processing pipeline on GCP using Cloud Build, Cloud Composer, Dataproc, and GCS Bucket.</description>
+      <category>GCP</category>
+      <category>Airflow</category>
+      <category>Dataproc</category>
+      <category>Spark</category>
+      <category>GCS</category>
+    </item>
+    <item>
+      <title>From Manual to Automated: Building a Spark Cluster on the Cloud with Terraform and Ansible</title>
+      <link>https://sourav-devv.github.io/blog/spark_cluster_terraform_ansible</link>
+      <guid isPermaLink="true">https://sourav-devv.github.io/blog/spark_cluster_terraform_ansible</guid>
+      <pubDate>Wed, 11 Jun 2025 00:00:00 GMT</pubDate>
+      <description>Automate the deployment of an Apache Spark cluster on AWS using Terraform for infrastructure provisioning and Ansible for configuration management.</description>
+      <category>Terraform</category>
+      <category>Ansible</category>
+      <category>Spark</category>
+      <category>AWS</category>
+      <category>CloudComputing</category>
+    </item>
+    <item>
+      <title>Step-by-Step Guide to Launching Your Own Apache Spark Cluster in the Cloud</title>
+      <link>https://sourav-devv.github.io/blog/setup_spark_cluster_on_cloud</link>
+      <guid isPermaLink="true">https://sourav-devv.github.io/blog/setup_spark_cluster_on_cloud</guid>
+      <pubDate>Mon, 05 May 2025 00:00:00 GMT</pubDate>
+      <description>Set up a scalable Apache Spark cluster on the cloud with one master and four worker nodes, using AWS as the infrastructure provider.</description>
+      <category>AWS</category>
+      <category>Linux</category>
+      <category>PySpark</category>
+      <category>DevOps</category>
+    </item>
+  </channel>
+</rss>
